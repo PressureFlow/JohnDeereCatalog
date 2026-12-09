@@ -470,9 +470,15 @@
     tdSec.appendChild(chSpan);
 
     const tdNotes = document.createElement("td");
-    tdNotes.className = "col-notes notes";
-    tdNotes.title = pNotes(p) || "";
-    tdNotes.appendChild(notesFragment(pNotes(p)));
+    tdNotes.className = "col-notes";
+    const noteStr = pNotes(p) || "";
+    if (noteStr) {
+      const notesDiv = document.createElement("div");
+      notesDiv.className = "notes";
+      notesDiv.title = noteStr;
+      notesDiv.appendChild(notesFragment(noteStr));
+      tdNotes.appendChild(notesDiv);
+    }
 
     const tdPage = document.createElement("td");
     tdPage.className = "col-page";
@@ -1169,7 +1175,7 @@
       where.textContent = fName(useFig) || sName(useSec) || "—";
       where.title = pName(q);
       const small = document.createElement("small");
-      small.textContent = `${useSec.code || ""} · ${cName(chapByCode[useSec.chapter] || {})}`;
+      small.textContent = `${useSec.code || ""} · ${cName(chapByCode[useSec.chapter] || {})}` + (q.k != null ? ` · Ключ ${q.k}` : "");
       where.appendChild(small);
 
       const qty = document.createElement("span");

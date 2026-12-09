@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JD Parts Explorer — 1110D Forwarder</title>
+  <meta name="description" content="Поиск запчастей по каталогу John Deere 1110D Forwarder (PC9497)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#0d120e">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="JD 1110D">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">JD</div>
+      <div class="brand-text">
+        <h1>Parts Explorer</h1>
+        <p>John Deere <b>1110D Forwarder</b> · каталог PC9497 (26-NOV-07)</p>
+      </div>
+    </div>
+
+    <div class="top-actions">
+      <div class="stats" id="stats"></div>
+      <button class="btn install-btn" id="installBtn" type="button" hidden>Установить</button>
+      <button class="icon-btn lang-btn" id="langBtn" title="Язык названий деталей" aria-label="Переключить язык названий">RU</button>
+      <button class="icon-btn" id="themeBtn" title="Сменить тему" aria-label="Сменить тему">◐</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel filters" aria-label="Фильтры">
+      <div class="search-box">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="search" type="search" autocomplete="off" spellcheck="false"
+               placeholder="Номер детали, название…  ( / )">
+        <button class="clear-btn" id="clearSearch" title="Очистить" aria-label="Очистить поиск" hidden>✕</button>
+      </div>
+
+      <label class="field">
+        <span>Раздел</span>
+        <select id="chapter"><option value="">Все разделы</option></select>
+      </label>
+
+      <label class="field">
+        <span>Узел</span>
+        <select id="section"><option value="">Все узлы</option></select>
+      </label>
+
+      <label class="field">
+        <span>Сортировка</span>
+        <select id="sort">
+          <option value="catalog">По каталогу</option>
+          <option value="pn">По номеру детали</option>
+          <option value="name">По названию</option>
+          <option value="page">По странице</option>
+        </select>
+      </label>
+
+      <div class="filter-actions">
+        <button class="btn" id="exportBtn" title="Экспортировать найденное в CSV">⭳ CSV</button>
+        <button class="btn ghost" id="resetBtn">Сбросить</button>
+      </div>
+    </section>
+
+    <div class="active-filters" id="activeFilters"></div>
+
+    <section class="panel config-panel" id="configPanel" aria-label="Комплектация машины">
+      <div class="config-head">
+        <div class="config-title-wrap">
+          <span class="diagrams-badge">Комплектация</span>
+          <h2 class="diagrams-title">Стрела, ротор и захват</h2>
+          <span class="config-summary" id="configSummary"></span>
+        </div>
+        <div class="config-actions">
+          <label class="config-only" title="Скрыть позиции других вариантов стрелы, ротора и захвата">
+            <input type="checkbox" id="cfgOnly"> Только моя комплектация
+          </label>
+          <button class="btn ghost small-btn" id="configReset" type="button">Сбросить</button>
+          <button class="btn ghost small-btn" id="toggleConfig" type="button" aria-expanded="true" aria-controls="configBody">Свернуть</button>
+        </div>
+      </div>
+      <div class="config-body" id="configBody">
+        <div class="config-group">
+          <span class="config-group-label">Стрела</span>
+          <button class="cfg-info" id="boomInfo" type="button" aria-expanded="false" aria-controls="boomPop" title="Чем отличаются стрелы">i</button>
+          <div class="config-chips" id="boomChips"></div>
+          <div class="cfg-pop" id="boomPop" hidden></div>
+        </div>
+        <div class="config-group">
+          <span class="config-group-label">Ротор</span>
+          <button class="cfg-info" id="rotorInfo" type="button" aria-expanded="false" aria-controls="rotorPop" title="Чем отличаются ротаторы">i</button>
+          <div class="config-chips" id="rotorChips"></div>
+          <div class="cfg-pop" id="rotorPop" hidden></div>
+        </div>
+        <div class="config-group">
+          <span class="config-group-label">Захват</span>
+          <button class="cfg-info" id="grappleInfo" type="button" aria-expanded="false" aria-controls="grapplePop" title="Чем отличаются захваты">i</button>
+          <div class="config-chips" id="grappleChips"></div>
+          <div class="cfg-pop" id="grapplePop" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel diagrams-panel" id="diagramsPanel" aria-label="Иллюстрации и схемы">
+      <div class="diagrams-head">
+        <div class="diagrams-title-wrap">
+          <span class="diagrams-badge" id="diagramsBadge">Схемы</span>
+          <h2 id="diagramsTitle" class="diagrams-title">Обзорные схемы машины</h2>
+          <span class="diagrams-sub" id="diagramsSub"></span>
+        </div>
+        <button class="btn ghost small-btn" id="toggleDiagrams" type="button" aria-expanded="true">Свернуть</button>
+      </div>
+      <div class="diagrams-body" id="diagramsBody">
+        <div class="diagrams-grid" id="diagramsGrid"></div>
+      </div>
+    </section>
+
+    <section class="panel results" aria-live="polite">
+      <div class="results-head">
+        <div class="result-count" id="resultCount">…</div>
+        <div class="hint" id="hint">Строк на странице: <span id="shownCount">0</span></div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="col-key">Ключ</th>
+              <th class="col-pn">№ детали</th>
+              <th class="col-name">Наименование</th>
+              <th class="col-qty">Кол-во</th>
+              <th class="col-sec">Узел / раздел</th>
+              <th class="col-notes">Примечание</th>
+              <th class="col-page">Стр.</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+
+      <div class="empty" id="empty" hidden>
+        <div class="empty-icon">🔍</div>
+        <h3>Ничего не найдено</h3>
+        <p>Попробуйте другой номер детали или очистите фильтры.</p>
+        <button class="btn" id="emptyReset">Сбросить фильтры</button>
+      </div>
+
+      <div class="more-wrap">
+        <button class="btn wide" id="moreBtn" hidden>Показать ещё</button>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span>Неофициальный справочник по PDF-каталогу запчастей. Названия переведены автоматически и могут содержать неточности.</span>
+      <span>Часть деталей помечена «СМ. СТР. …» — это ссылка на другую страницу каталога.</span>
+    </footer>
+  </main>
+
+  <dialog id="detail" aria-labelledby="detailTitle">
+    <div class="detail-top">
+      <div>
+        <div class="detail-kicker">Деталь</div>
+        <h2 id="detailTitle" class="detail-pn">—</h2>
+        <div class="detail-name" id="detailName"></div>
+        <div class="detail-orig" id="detailOrig"></div>
+      </div>
+      <div class="detail-buttons">
+        <button class="btn" id="copyDetail">⧉ Копировать номер</button>
+        <button class="icon-btn" id="closeDetail" aria-label="Закрыть">✕</button>
+      </div>
+    </div>
+
+    <div class="detail-diagram" id="detailDiagram" hidden>
+      <div class="detail-diagram-bar">
+        <span class="detail-kicker" id="detailDiagramLabel">Схема узла</span>
+        <span class="detail-key-pill" id="detailKeyPill" hidden></span>
+      </div>
+      <button type="button" class="detail-diagram-btn" id="detailDiagramBtn" title="Открыть схему в полном размере">
+        <img id="detailDiagramImg" alt="">
+        <span class="zoom-hint">⤢ Увеличить схему</span>
+      </button>
+    </div>
+
+    <div class="detail-grid" id="detailGrid"></div>
+
+    <div class="detail-notes" id="detailNotes" hidden>
+      <div class="detail-kicker">Примечание</div>
+      <p id="detailNotesText"></p>
+      <p class="detail-orig" id="detailNotesOrig"></p>
+    </div>
+
+    <div class="detail-uses">
+      <div class="detail-kicker">Встречается в каталоге: <span id="usesCount">0</span></div>
+      <div class="uses-list" id="usesList"></div>
+    </div>
+  </dialog>
+
+  <dialog id="lightbox" class="lightbox" aria-labelledby="lbTitle">
+    <div class="lb-head">
+      <div class="lb-meta">
+        <div class="lb-kicker" id="lbKicker">Схема каталога</div>
+        <h2 id="lbTitle" class="lb-title">—</h2>
+        <div class="lb-part-pill" id="lbPartPill" hidden></div>
+      </div>
+      <div class="lb-controls">
+        <button class="btn ghost small-btn" id="lbFilterBtn" type="button" hidden>Показать детали</button>
+        <div class="lb-zoom-group" role="group" aria-label="Масштаб">
+          <button class="icon-btn" id="lbZoomOut" type="button" title="Уменьшить">−</button>
+          <button class="btn ghost small-btn" id="lbZoomReset" type="button" title="Сбросить масштаб">100%</button>
+          <button class="icon-btn" id="lbZoomIn" type="button" title="Увеличить">+</button>
+        </div>
+        <button class="icon-btn" id="lbClose" type="button" aria-label="Закрыть">✕</button>
+      </div>
+    </div>
+
+    <div class="lb-stage" id="lbStage">
+      <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Предыдущая схема" hidden>‹</button>
+      <div class="lb-canvas" id="lbCanvas">
+        <img id="lbImg" alt="" draggable="false">
+      </div>
+      <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Следующая схема" hidden>›</button>
+    </div>
+
+    <div class="lb-foot">
+      <span id="lbCaption"></span>
+      <span class="lb-hint">Колёсико — масштаб · Перетаскивание — сдвиг · Двойной клик — 2× · ←/→ — листать</span>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -4951,7 +4951,7 @@
    "nameRu": "ШИНА",
    "qty": "4",
    "notes": "2517- 710/45-26.5/20 FOREST KING F SF,USE WITH HD AXLE LOK 167",
-   "notesRu": "2517- 710/45-26.5/20 FOREST KING F SF,USE WITH HD AXLE LOK 167",
+   "notesRu": "2517- 710/45-26.5/20 FOREST KING F SF, ИСПОЛЬЗОВАТЬ С HD МОСТОМ LOK 167",
    "page": "0110-3",
    "sec": "0110",
    "fig": 0
@@ -5179,7 +5179,7 @@
    "nameRu": "ОБОД И ЦЕНТР КОЛЕСА",
    "qty": "4",
    "notes": "2517- 24X26.5 OFFSET +10, USE WITH HD AXLE LOK167",
-   "notesRu": "2517- 24 х 26.5 ВЫЛЕТ +10, ИСПОЛЬЗОВАТЬ С ОСЬЮ HD LOK167",
+   "notesRu": "2517- 24X26.5 ВЫЛЕТ +10, ИСПОЛЬЗОВАТЬ С HD МОСТОМ LOK167",
    "page": "0110-3",
    "sec": "0110",
    "fig": 0
@@ -5527,7 +5527,7 @@
    "nameRu": "ОБОД И ЦЕНТР КОЛЕСА",
    "qty": "8",
    "notes": "2517- RWC 24X26.5, OFFSET +10, USE WITH HD AXLE LOK167",
-   "notesRu": "2517- RWC 24 х 26.5, ВЫЛЕТ +10, USE WITH HD AXLE LOK167",
+   "notesRu": "2517- RWC 24X26.5, ВЫЛЕТ +10, ИСПОЛЬЗОВАТЬ С HD МОСТОМ LOK167",
    "page": "0110-5",
    "sec": "0110",
    "fig": 1
@@ -5539,7 +5539,7 @@
    "nameRu": "ОБОД И ЦЕНТР КОЛЕСА",
    "qty": "8",
    "notes": "2517- RWC 20X26.5, OFFSET +60, USE WITH HD AXLE LOK167",
-   "notesRu": "2517- RWC 20 х 26.5, ВЫЛЕТ +60, USE WITH HD AXLE LOK167",
+   "notesRu": "2517- RWC 20X26.5, ВЫЛЕТ +60, ИСПОЛЬЗОВАТЬ С HD МОСТОМ LOK167",
    "page": "0110-5",
    "sec": "0110",
    "fig": 1
@@ -5683,7 +5683,7 @@
    "nameRu": "ТОРМОЗ",
    "qty": "2",
    "notes": "SEE PAGE 0252-2",
-   "notesRu": "SEE PAGE 0252-2",
+   "notesRu": "СМ. СТР. 0252-2",
    "page": "0201-3",
    "sec": "0201",
    "fig": 2
@@ -6595,7 +6595,7 @@
    "nameRu": "ТОРМОЗ",
    "qty": "2",
    "notes": "SEE PAGE 0252-2",
-   "notesRu": "SEE PAGE 0252-2",
+   "notesRu": "СМ. СТР. 0252-2",
    "page": "0201-7",
    "sec": "0201",
    "fig": 4
@@ -7171,7 +7171,7 @@
    "nameRu": "ТОРМОЗ",
    "qty": "2",
    "notes": "SEE PAGE 0252-2",
-   "notesRu": "SEE PAGE 0252-2",
+   "notesRu": "СМ. СТР. 0252-2",
    "page": "0201-9",
    "sec": "0201",
    "fig": 5
@@ -7831,7 +7831,7 @@
    "nameRu": "ГИДРОЦИЛИНДР",
    "qty": "1",
    "notes": "SEE PAGE 0252-4",
-   "notesRu": "SEE PAGE 0252-4",
+   "notesRu": "СМ. СТР. 0252-4",
    "page": "0201-11",
    "sec": "0201",
    "fig": 6
@@ -10651,7 +10651,7 @@
    "nameRu": "ШТОК",
    "qty": "1",
    "notes": "INCL IN ITEM 12",
-   "notesRu": "INCL IN ITEM 12",
+   "notesRu": "ВКЛ. В ПОЗ. 12",
    "page": "0210-3",
    "sec": "0210",
    "fig": 11
@@ -11311,7 +11311,7 @@
    "nameRu": "ШТОК",
    "qty": "1",
    "notes": "INCL IN ITEM 12",
-   "notesRu": "INCL IN ITEM 12",
+   "notesRu": "ВКЛ. В ПОЗ. 12",
    "page": "0210-5",
    "sec": "0210",
    "fig": 12
@@ -11971,7 +11971,7 @@
    "nameRu": "ШТОК",
    "qty": "1",
    "notes": "INCL IN ITEM 12",
-   "notesRu": "INCL IN ITEM 12",
+   "notesRu": "ВКЛ. В ПОЗ. 12",
    "page": "0210-7",
    "sec": "0210",
    "fig": 13
@@ -13135,7 +13135,7 @@
    "nameRu": "ТОРМОЗ",
    "qty": "4",
    "notes": "SEE PAGE 0252-2",
-   "notesRu": "SEE PAGE 0252-2",
+   "notesRu": "СМ. СТР. 0252-2",
    "page": "0225-3",
    "sec": "0225",
    "fig": 15
@@ -13147,7 +13147,7 @@
    "nameRu": "ДИФФЕРЕНЦИАЛ",
    "qty": "1",
    "notes": "SEE PAGE 0210-4-6",
-   "notesRu": "SEE PAGE 0210-4-6",
+   "notesRu": "СМ. СТР. 0210-4-6",
    "page": "0225-3",
    "sec": "0225",
    "fig": 15
@@ -13195,7 +13195,7 @@
    "nameRu": "МОСТ",
    "qty": "1",
    "notes": "SEE PAGE 0201-8-10",
-   "notesRu": "SEE PAGE 0201-8-10",
+   "notesRu": "СМ. СТР. 0201-8-10",
    "page": "0225-3",
    "sec": "0225",
    "fig": 15
@@ -13207,7 +13207,7 @@
    "nameRu": "ПРИВОДНОЙ ВАЛ",
    "qty": "1",
    "notes": "SEE PAGE 0225-4",
-   "notesRu": "SEE PAGE 0225-4",
+   "notesRu": "СМ. СТР. 0225-4",
    "page": "0225-3",
    "sec": "0225",
    "fig": 15
@@ -13219,7 +13219,7 @@
    "nameRu": "ПРИВОДНОЙ ВАЛ",
    "qty": "1",
    "notes": "SEE PAGE 0225-4",
-   "notesRu": "SEE PAGE 0225-4",
+   "notesRu": "СМ. СТР. 0225-4",
    "page": "0225-3",
    "sec": "0225",
    "fig": 15
@@ -13231,7 +13231,7 @@
    "nameRu": "ПРИВОДНОЙ ВАЛ",
    "qty": "1",
    "notes": "SEE PAGE 0225-4",
-   "notesRu": "SEE PAGE 0225-4",
+   "notesRu": "СМ. СТР. 0225-4",
    "page": "0225-3",
    "sec": "0225",
    "fig": 15
@@ -13243,7 +13243,7 @@
    "nameRu": "ТРАНСМИССИЯ",
    "qty": "1",
    "notes": "SEE PAGE 0350-2-10",
-   "notesRu": "SEE PAGE 0350-2-10",
+   "notesRu": "СМ. СТР. 0350-2-10",
    "page": "0225-3",
    "sec": "0225",
    "fig": 15
@@ -13255,7 +13255,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ МОТОР",
    "qty": "1",
    "notes": "SEE PAGE 2167-2",
-   "notesRu": "SEE PAGE 2167-2",
+   "notesRu": "СМ. СТР. 2167-2",
    "page": "0225-3",
    "sec": "0225",
    "fig": 15
@@ -13267,7 +13267,7 @@
    "nameRu": "ПРИВОДНОЙ ВАЛ",
    "qty": "1",
    "notes": "SEE PAGE 0225-4",
-   "notesRu": "SEE PAGE 0225-4",
+   "notesRu": "СМ. СТР. 0225-4",
    "page": "0225-3",
    "sec": "0225",
    "fig": 15
@@ -13279,7 +13279,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ НАСОС",
    "qty": "1",
    "notes": "SEE PAGE 2161-2",
-   "notesRu": "SEE PAGE 2161-2",
+   "notesRu": "СМ. СТР. 2161-2",
    "page": "0225-3",
    "sec": "0225",
    "fig": 15
@@ -13291,7 +13291,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ НАСОС",
    "qty": "1",
    "notes": "SEE PAGE 2161-4",
-   "notesRu": "SEE PAGE 2161-4",
+   "notesRu": "СМ. СТР. 2161-4",
    "page": "0225-3",
    "sec": "0225",
    "fig": 15
@@ -13303,7 +13303,7 @@
    "nameRu": "ДИЗЕЛЬНЫЙ ДВИГАТЕЛЬ",
    "qty": "1",
    "notes": "SEE SECTION 0400",
-   "notesRu": "SEE SECTION 0400",
+   "notesRu": "СМ. РАЗДЕЛ 0400",
    "page": "0225-3",
    "sec": "0225",
    "fig": 15
@@ -13315,7 +13315,7 @@
    "nameRu": "ДИФФЕРЕНЦИАЛ",
    "qty": "1",
    "notes": "SEE PAGE 0210-2",
-   "notesRu": "SEE PAGE 0210-2",
+   "notesRu": "СМ. СТР. 0210-2",
    "page": "0225-3",
    "sec": "0225",
    "fig": 15
@@ -13327,7 +13327,7 @@
    "nameRu": "МОСТ",
    "qty": "1",
    "notes": "SEE PAGE 0201-2",
-   "notesRu": "SEE PAGE 0201-2",
+   "notesRu": "СМ. СТР. 0201-2",
    "page": "0225-3",
    "sec": "0225",
    "fig": 15
@@ -14467,7 +14467,7 @@
    "nameRu": "ТРАНСМИССИЯ",
    "qty": "1",
    "notes": "SEE PAGE 0350-2",
-   "notesRu": "SEE PAGE 0350-2",
+   "notesRu": "СМ. СТР. 0350-2",
    "page": "0342-3",
    "sec": "0342",
    "fig": 18
@@ -16615,7 +16615,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 2162-2",
-   "notesRu": "SEE PAGE 2162-2",
+   "notesRu": "СМ. СТР. 2162-2",
    "page": "0360-3",
    "sec": "0360",
    "fig": 25
@@ -16627,7 +16627,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ МОТОР",
    "qty": "1",
    "notes": "SEE PAGE 2167-2",
-   "notesRu": "SEE PAGE 2167-2",
+   "notesRu": "СМ. СТР. 2167-2",
    "page": "0360-3",
    "sec": "0360",
    "fig": 25
@@ -16639,7 +16639,7 @@
    "nameRu": "ТРАНСМИССИЯ",
    "qty": "1",
    "notes": "SEE PAGE 0350-2-10",
-   "notesRu": "SEE PAGE 0350-2-10",
+   "notesRu": "СМ. СТР. 0350-2-10",
    "page": "0360-3",
    "sec": "0360",
    "fig": 25
@@ -16711,7 +16711,7 @@
    "nameRu": "КОЛЕНВАЛ",
    "qty": "1",
    "notes": "(A)ASSY, INCL KEYS 2, 3,6. (ALSO ORDER RE516340 AND RE44574)",
-   "notesRu": "(A)ASSY, INCL KEYS 2, 3,6. (ALSO ORDER RE516340 AND RE44574)",
+   "notesRu": "(A)ASSY, INCL KEYS 2, 3,6. (ТАКЖЕ ЗАКАЗАТЬ RE516340 AND RE44574)",
    "page": "0401-2",
    "sec": "0401",
    "fig": 26
@@ -16999,7 +16999,7 @@
    "nameRu": "КОРПУС",
    "qty": "1",
    "notes": "NSEP, (MARKED R518809 OR R525452) (ORDER RE533148)",
-   "notesRu": "NSEP, (MARKED R518809 OR R525452) (ORDER RE533148)",
+   "notesRu": "NSEP, (С МАРКИРОВКОЙ R518809 OR R525452) (ЗАКАЗАТЬ RE533148)",
    "page": "0402-5",
    "sec": "0402",
    "fig": 29
@@ -17383,7 +17383,7 @@
    "nameRu": "CYLINDER LINER",
    "qty": "1",
    "notes": "NSEP, (ORDER RE530616)",
-   "notesRu": "NSEP, (ORDER RE530616)",
+   "notesRu": "NSEP, (ЗАКАЗАТЬ RE530616)",
    "page": "0403-3",
    "sec": "0403",
    "fig": 31
@@ -17407,7 +17407,7 @@
    "nameRu": "УПЛОТНЕНИЕ",
    "qty": "1",
    "notes": "NSEP, (ORDER AR65507)",
-   "notesRu": "NSEP, (ORDER AR65507)",
+   "notesRu": "NSEP, (ЗАКАЗАТЬ AR65507)",
    "page": "0403-3",
    "sec": "0403",
    "fig": 31
@@ -17419,7 +17419,7 @@
    "nameRu": "УПЛОТНИТЕЛЬНОЕ КОЛЬЦО",
    "qty": "1",
    "notes": "NSEP, (ORDER AR65507)",
-   "notesRu": "NSEP, (ORDER AR65507)",
+   "notesRu": "NSEP, (ЗАКАЗАТЬ AR65507)",
    "page": "0403-3",
    "sec": "0403",
    "fig": 31
@@ -17431,7 +17431,7 @@
    "nameRu": "УПЛОТНИТЕЛЬНОЕ КОЛЬЦО",
    "qty": "1",
    "notes": "NSEP, (ORDER AR65507)",
-   "notesRu": "NSEP, (ORDER AR65507)",
+   "notesRu": "NSEP, (ЗАКАЗАТЬ AR65507)",
    "page": "0403-3",
    "sec": "0403",
    "fig": 31
@@ -17455,7 +17455,7 @@
    "nameRu": "ПОРШНЕВОЕ КОЛЬЦО",
    "qty": "1",
    "notes": "NSEP, (ORDER RE530613)",
-   "notesRu": "NSEP, (ORDER RE530613)",
+   "notesRu": "NSEP, (ЗАКАЗАТЬ RE530613)",
    "page": "0403-3",
    "sec": "0403",
    "fig": 31
@@ -17467,7 +17467,7 @@
    "nameRu": "ПОРШНЕВОЕ КОЛЬЦО",
    "qty": "1",
    "notes": "NSEP, (ORDER RE530613)",
-   "notesRu": "NSEP, (ORDER RE530613)",
+   "notesRu": "NSEP, (ЗАКАЗАТЬ RE530613)",
    "page": "0403-3",
    "sec": "0403",
    "fig": 31
@@ -17479,7 +17479,7 @@
    "nameRu": "ПОРШНЕВОЕ КОЛЬЦО",
    "qty": "1",
    "notes": "NSEP, (ORDER RE530613)",
-   "notesRu": "NSEP, (ORDER RE530613)",
+   "notesRu": "NSEP, (ЗАКАЗАТЬ RE530613)",
    "page": "0403-3",
    "sec": "0403",
    "fig": 31
@@ -17491,7 +17491,7 @@
    "nameRu": "ПОРШЕНЬ",
    "qty": "1",
    "notes": "NSEP, (MARKED RE515037) (ORDER RE530616)",
-   "notesRu": "NSEP, (MARKED RE515037) (ORDER RE530616)",
+   "notesRu": "NSEP, (С МАРКИРОВКОЙ RE515037) (ЗАКАЗАТЬ RE530616)",
    "page": "0403-3",
    "sec": "0403",
    "fig": 31
@@ -17599,7 +17599,7 @@
    "nameRu": "БЛОК ЦИЛИНДРОВ",
    "qty": "1",
    "notes": "(MARKED R504850)",
-   "notesRu": "(MARKED R504850)",
+   "notesRu": "(С МАРКИРОВКОЙ R504850)",
    "page": "0404-3",
    "sec": "0404",
    "fig": 32
@@ -17899,7 +17899,7 @@
    "nameRu": "ШЕСТЕРНЯ",
    "qty": "1",
    "notes": "(ORDER RE521756)",
-   "notesRu": "(ORDER RE521756)",
+   "notesRu": "(ЗАКАЗАТЬ RE521756)",
    "page": "0407-2",
    "sec": "0407",
    "fig": 33
@@ -17911,7 +17911,7 @@
    "nameRu": "КОРПУС",
    "qty": "1",
    "notes": "(ORDER RE521756)",
-   "notesRu": "(ORDER RE521756)",
+   "notesRu": "(ЗАКАЗАТЬ RE521756)",
    "page": "0407-2",
    "sec": "0407",
    "fig": 33
@@ -17923,7 +17923,7 @@
    "nameRu": "ШЕСТЕРНЯ",
    "qty": "1",
    "notes": "(ORDER RE521756)",
-   "notesRu": "(ORDER RE521756)",
+   "notesRu": "(ЗАКАЗАТЬ RE521756)",
    "page": "0407-2",
    "sec": "0407",
    "fig": 33
@@ -17935,7 +17935,7 @@
    "nameRu": "КРЫШКА",
    "qty": "1",
    "notes": "(ORDER RE521756)",
-   "notesRu": "(ORDER RE521756)",
+   "notesRu": "(ЗАКАЗАТЬ RE521756)",
    "page": "0407-2",
    "sec": "0407",
    "fig": 33
@@ -19171,7 +19171,7 @@
    "nameRu": "ФОРСУНКА",
    "qty": "6",
    "notes": "-XXXXX NSEP (TYPE 74- 1000CC) (ORDER RE529414)",
-   "notesRu": "-XXXXX NSEP (TYPE 74- 1000CC) (ORDER RE529414)",
+   "notesRu": "-XXXXX NSEP (TYPE 74- 1000CC) (ЗАКАЗАТЬ RE529414)",
    "page": "0413-3",
    "sec": "0413",
    "fig": 41
@@ -19387,7 +19387,7 @@
    "nameRu": "ФОРСУНКА",
    "qty": "6",
    "notes": "XXXXXX- NSEP (TYPE 74 -1000CC) (ORDER RE529414)",
-   "notesRu": "XXXXXX- NSEP (TYPE 74 -1000CC) (ORDER RE529414)",
+   "notesRu": "XXXXXX- NSEP (TYPE 74 -1000CC) (ЗАКАЗАТЬ RE529414)",
    "page": "0413-3B",
    "sec": "0413",
    "fig": 41
@@ -20671,7 +20671,7 @@
    "nameRu": "КРЫШКА",
    "qty": "1",
    "notes": "NSEP, (MARKED R503769) (ORDER RE526615)",
-   "notesRu": "NSEP, (MARKED R503769) (ORDER RE526615)",
+   "notesRu": "NSEP, (С МАРКИРОВКОЙ R503769) (ЗАКАЗАТЬ RE526615)",
    "page": "0417-3",
    "sec": "0417",
    "fig": 49
@@ -20815,7 +20815,7 @@
    "nameRu": "ВАЛ",
    "qty": "1",
    "notes": "NSEP, (ORDER RE509813)",
-   "notesRu": "NSEP, (ORDER RE509813)",
+   "notesRu": "NSEP, (ЗАКАЗАТЬ RE509813)",
    "page": "0417-3",
    "sec": "0417",
    "fig": 49
@@ -20827,7 +20827,7 @@
    "nameRu": "ШАРИКОВЫЙ ПОДШИПНИК",
    "qty": "1",
    "notes": "NSEP, (ORDER RE509813)",
-   "notesRu": "NSEP, (ORDER RE509813)",
+   "notesRu": "NSEP, (ЗАКАЗАТЬ RE509813)",
    "page": "0417-3",
    "sec": "0417",
    "fig": 49
@@ -20839,7 +20839,7 @@
    "nameRu": "УПЛОТНЕНИЕ",
    "qty": "1",
    "notes": "NSEP, (ORDER RE509813)",
-   "notesRu": "NSEP, (ORDER RE509813)",
+   "notesRu": "NSEP, (ЗАКАЗАТЬ RE509813)",
    "page": "0417-3",
    "sec": "0417",
    "fig": 49
@@ -20851,7 +20851,7 @@
    "nameRu": "IMPELLER",
    "qty": "1",
    "notes": "NSEP, (MARKED R123395) (ORDER RE509813)",
-   "notesRu": "NSEP, (MARKED R123395) (ORDER RE509813)",
+   "notesRu": "NSEP, (С МАРКИРОВКОЙ R123395) (ЗАКАЗАТЬ RE509813)",
    "page": "0417-3",
    "sec": "0417",
    "fig": 49
@@ -21031,7 +21031,7 @@
    "nameRu": "КОМПЛЕКТ",
    "qty": "1",
    "notes": "INCL. INSTRUCTIONS, (ALSO ORDER R123417 AND R123226)",
-   "notesRu": "INCL. INSTRUCTIONS, (ALSO ORDER R123417 AND R123226)",
+   "notesRu": "INCL. INSTRUCTIONS, (ТАКЖЕ ЗАКАЗАТЬ R123417 AND R123226)",
    "page": "0417-3",
    "sec": "0417",
    "fig": 49
@@ -21535,7 +21535,7 @@
    "nameRu": "INTERMEDIATE HOUSING",
    "qty": "1",
    "notes": "(MARKED R502811) (ORDER RE508599)",
-   "notesRu": "(MARKED R502811) (ORDER RE508599)",
+   "notesRu": "(С МАРКИРОВКОЙ R502811) (ЗАКАЗАТЬ RE508599)",
    "page": "0419-2",
    "sec": "0419",
    "fig": 55
@@ -22303,7 +22303,7 @@
    "nameRu": "СТУПИЦА",
    "qty": "1",
    "notes": "(ORDER RE503664)",
-   "notesRu": "(ORDER RE503664)",
+   "notesRu": "(ЗАКАЗАТЬ RE503664)",
    "page": "0429-2",
    "sec": "0429",
    "fig": 61
@@ -23515,7 +23515,7 @@
    "nameRu": "КРОНШТЕЙН",
    "qty": "1",
    "notes": "SEE PAGE 1810-4 ITEM 12",
-   "notesRu": "SEE PAGE 1810-4 ITEM 12",
+   "notesRu": "СМ. СТР. 1810-4 ПОЗ. 12",
    "page": "0510-3",
    "sec": "0510",
    "fig": 68
@@ -24583,7 +24583,7 @@
    "nameRu": "РАДИАТОР",
    "qty": "1",
    "notes": "SEE PAGE 0510-2",
-   "notesRu": "SEE PAGE 0510-2",
+   "notesRu": "СМ. СТР. 0510-2",
    "page": "0510-5",
    "sec": "0510",
    "fig": 69
@@ -24607,7 +24607,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ НАСОС",
    "qty": "1",
    "notes": "SEE PAGE 2161-4",
-   "notesRu": "SEE PAGE 2161-4",
+   "notesRu": "СМ. СТР. 2161-4",
    "page": "0510-5",
    "sec": "0510",
    "fig": 69
@@ -24619,7 +24619,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ НАСОС",
    "qty": "1",
    "notes": "SEE PAGE 2161-2",
-   "notesRu": "SEE PAGE 2161-2",
+   "notesRu": "СМ. СТР. 2161-2",
    "page": "0510-5",
    "sec": "0510",
    "fig": 69
@@ -24643,7 +24643,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ МОТОР",
    "qty": "1",
    "notes": "SEE PAGE 2167-2",
-   "notesRu": "SEE PAGE 2167-2",
+   "notesRu": "СМ. СТР. 2167-2",
    "page": "0510-5",
    "sec": "0510",
    "fig": 69
@@ -24691,7 +24691,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ БАЧОК",
    "qty": "1",
    "notes": "SEE PAGE 2164-2",
-   "notesRu": "SEE PAGE 2164-2",
+   "notesRu": "СМ. СТР. 2164-2",
    "page": "0510-5",
    "sec": "0510",
    "fig": 69
@@ -24847,7 +24847,7 @@
    "nameRu": "КЛАПАН УПРАВЛЕНИЯ",
    "qty": "1",
    "notes": "SEE PAGE 3762-2",
-   "notesRu": "SEE PAGE 3762-2",
+   "notesRu": "СМ. СТР. 3762-2",
    "page": "0510-5",
    "sec": "0510",
    "fig": 69
@@ -25543,7 +25543,7 @@
    "nameRu": "ТОПЛИВНЫЙ ФИЛЬТР",
    "qty": "1",
    "notes": "SEE PAGE 0413-4,6,8,10",
-   "notesRu": "SEE PAGE 0413-4,6,8,10",
+   "notesRu": "СМ. СТР. 0413-4,6,8,10",
    "page": "0540-3",
    "sec": "0540",
    "fig": 72
@@ -25603,7 +25603,7 @@
    "nameRu": "ГЕНЕРАТОР",
    "qty": "1",
    "notes": "SEE PAGE 0423-4",
-   "notesRu": "SEE PAGE 0423-4",
+   "notesRu": "СМ. СТР. 0423-4",
    "page": "0540-3",
    "sec": "0540",
    "fig": 72
@@ -25627,7 +25627,7 @@
    "nameRu": "ТРУБНАЯ ПРОБКА",
    "qty": "1",
    "notes": "SEE PAGE 0578-4",
-   "notesRu": "SEE PAGE 0578-4",
+   "notesRu": "СМ. СТР. 0578-4",
    "page": "0540-3",
    "sec": "0540",
    "fig": 72
@@ -25903,7 +25903,7 @@
    "nameRu": "ФИЛЬТРУЮЩИЙ ЭЛЕМЕНТ",
    "qty": "1",
    "notes": "SEE PAGE 0413-4",
-   "notesRu": "SEE PAGE 0413-4",
+   "notesRu": "СМ. СТР. 0413-4",
    "page": "0560-3",
    "sec": "0560",
    "fig": 73
@@ -26071,7 +26071,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 0564-2",
-   "notesRu": "SEE PAGE 0564-2",
+   "notesRu": "СМ. СТР. 0564-2",
    "page": "0560-3",
    "sec": "0560",
    "fig": 73
@@ -26563,7 +26563,7 @@
    "nameRu": "ГНЕЗДО",
    "qty": "1",
    "notes": "SEE PAGE 1674-2",
-   "notesRu": "SEE PAGE 1674-2",
+   "notesRu": "СМ. СТР. 1674-2",
    "page": "0560-3",
    "sec": "0560",
    "fig": 73
@@ -26659,7 +26659,7 @@
    "nameRu": "ФИЛЬТРУЮЩИЙ ЭЛЕМЕНТ",
    "qty": "1",
    "notes": "SEE PAGE 0413-5",
-   "notesRu": "SEE PAGE 0413-5",
+   "notesRu": "СМ. СТР. 0413-5",
    "page": "0560-5",
    "sec": "0560",
    "fig": 74
@@ -26671,7 +26671,7 @@
    "nameRu": "ШЛАНГ",
    "qty": "1",
    "notes": "SEE PAGE 0560-2 POS 23",
-   "notesRu": "SEE PAGE 0560-2 POS 23",
+   "notesRu": "СМ. СТР. 0560-2 POS 23",
    "page": "0560-5",
    "sec": "0560",
    "fig": 74
@@ -27883,7 +27883,7 @@
    "nameRu": "ЦИЛИНДР",
    "qty": "2",
    "notes": "SEE PAGE 0965-2",
-   "notesRu": "SEE PAGE 0965-2",
+   "notesRu": "СМ. СТР. 0965-2",
    "page": "0960-3",
    "sec": "0960",
    "fig": 81
@@ -28111,7 +28111,7 @@
    "nameRu": "КЛАПАН УПРАВЛЕНИЯ",
    "qty": "1",
    "notes": "SEE PAGE 3762-2",
-   "notesRu": "SEE PAGE 3762-2",
+   "notesRu": "СМ. СТР. 3762-2",
    "page": "0960-3",
    "sec": "0960",
    "fig": 81
@@ -28471,7 +28471,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 0960-2 ITEM 7",
-   "notesRu": "SEE PAGE 0960-2 ITEM 7",
+   "notesRu": "СМ. СТР. 0960-2 ПОЗ. 7",
    "page": "0960-5",
    "sec": "0960",
    "fig": 82
@@ -28651,7 +28651,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 2162-2",
-   "notesRu": "SEE PAGE 2162-2",
+   "notesRu": "СМ. СТР. 2162-2",
    "page": "1011-3",
    "sec": "1011",
    "fig": 84
@@ -28723,7 +28723,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 1062-2",
-   "notesRu": "SEE PAGE 1062-2",
+   "notesRu": "СМ. СТР. 1062-2",
    "page": "1011-3",
    "sec": "1011",
    "fig": 84
@@ -29407,7 +29407,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 2162-2",
-   "notesRu": "SEE PAGE 2162-2",
+   "notesRu": "СМ. СТР. 2162-2",
    "page": "1011-5",
    "sec": "1011",
    "fig": 85
@@ -29611,7 +29611,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 1062-2",
-   "notesRu": "SEE PAGE 1062-2",
+   "notesRu": "СМ. СТР. 1062-2",
    "page": "1011-5",
    "sec": "1011",
    "fig": 85
@@ -29947,7 +29947,7 @@
    "nameRu": "ШТУЦЕР",
    "qty": "1",
    "notes": "SEE PAGE 3163-4",
-   "notesRu": "SEE PAGE 3163-4",
+   "notesRu": "СМ. СТР. 3163-4",
    "page": "1011-7",
    "sec": "1011",
    "fig": 86
@@ -29971,7 +29971,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 2162-2",
-   "notesRu": "SEE PAGE 2162-2",
+   "notesRu": "СМ. СТР. 2162-2",
    "page": "1011-7",
    "sec": "1011",
    "fig": 86
@@ -31075,7 +31075,7 @@
    "nameRu": "СТАРТЕР",
    "qty": "1",
    "notes": "SEE PAGE 0422-2",
-   "notesRu": "SEE PAGE 0422-2",
+   "notesRu": "СМ. СТР. 0422-2",
    "page": "1671-3",
    "sec": "1671",
    "fig": 90
@@ -32431,7 +32431,7 @@
    "nameRu": "ЖГУТ ПРОВОДОВ",
    "qty": "1",
    "notes": "SEE PAGE 1674-2 ITEM 3",
-   "notesRu": "SEE PAGE 1674-2 ITEM 3",
+   "notesRu": "СМ. СТР. 1674-2 ПОЗ. 3",
    "page": "1673-7B",
    "sec": "1673",
    "fig": 95
@@ -32959,7 +32959,7 @@
    "nameRu": "ФАРА",
    "qty": "2",
    "notes": "INCL ITEMS 15-23",
-   "notesRu": "INCL ITEMS 15-23",
+   "notesRu": "ВКЛ. ПОЗ. 15-23",
    "page": "1673-11",
    "sec": "1673",
    "fig": 97
@@ -33343,7 +33343,7 @@
    "nameRu": "БЛОК ПРЕДОХРАНИТЕЛЕЙ",
    "qty": "1",
    "notes": "SEE PAGE 1671-2ITEM 32",
-   "notesRu": "SEE PAGE 1671-2ITEM 32",
+   "notesRu": "СМ. СТР. 1671-2ITEM 32",
    "page": "1674-3",
    "sec": "1674",
    "fig": 98
@@ -34099,7 +34099,7 @@
    "nameRu": "ARMREST",
    "qty": "1",
    "notes": "SEE PAGE 1674-10",
-   "notesRu": "SEE PAGE 1674-10",
+   "notesRu": "СМ. СТР. 1674-10",
    "page": "1674-9",
    "sec": "1674",
    "fig": 101
@@ -34135,7 +34135,7 @@
    "nameRu": "ARMREST",
    "qty": "1",
    "notes": "SEE PAGE 1674-10",
-   "notesRu": "SEE PAGE 1674-10",
+   "notesRu": "СМ. СТР. 1674-10",
    "page": "1674-9",
    "sec": "1674",
    "fig": 101
@@ -34315,7 +34315,7 @@
    "nameRu": "ЖГУТ ПРОВОДОВ",
    "qty": "1",
    "notes": "SEE PAGE 1674-10",
-   "notesRu": "SEE PAGE 1674-10",
+   "notesRu": "СМ. СТР. 1674-10",
    "page": "1674-9",
    "sec": "1674",
    "fig": 101
@@ -34411,7 +34411,7 @@
    "nameRu": "ВИНТ",
    "qty": "1",
    "notes": "KAB, SEE PAGES 1821-2-4 ITEM 24",
-   "notesRu": "KAB, SEE PAGES 1821-2-4 ITEM 24",
+   "notesRu": "KAB, СМ. СТР. 1821-2-4 ПОЗ. 24",
    "page": "1674-9",
    "sec": "1674",
    "fig": 101
@@ -34579,7 +34579,7 @@
    "nameRu": "МОДУЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1674-8",
-   "notesRu": "SEE PAGE 1674-8",
+   "notesRu": "СМ. СТР. 1674-8",
    "page": "1674-11",
    "sec": "1674",
    "fig": 102
@@ -34591,7 +34591,7 @@
    "nameRu": "КРОНШТЕЙН",
    "qty": "1",
    "notes": "SEE PAGE 1821-6",
-   "notesRu": "SEE PAGE 1821-6",
+   "notesRu": "СМ. СТР. 1821-6",
    "page": "1674-11",
    "sec": "1674",
    "fig": 102
@@ -34627,7 +34627,7 @@
    "nameRu": "ELECTRICAL EQUIPMENT",
    "qty": "1",
    "notes": "SEE PAGE 1674-8",
-   "notesRu": "SEE PAGE 1674-8",
+   "notesRu": "СМ. СТР. 1674-8",
    "page": "1674-11",
    "sec": "1674",
    "fig": 102
@@ -34927,7 +34927,7 @@
    "nameRu": "МОДУЛЬ",
    "qty": "1",
    "notes": "HUB, SEE PAGE 1674-4",
-   "notesRu": "HUB, SEE PAGE 1674-4",
+   "notesRu": "HUB, СМ. СТР. 1674-4",
    "page": "1674-13",
    "sec": "1674",
    "fig": 103
@@ -34951,7 +34951,7 @@
    "nameRu": "КРОНШТЕЙН",
    "qty": "1",
    "notes": "SEE PAGE 1674-14",
-   "notesRu": "SEE PAGE 1674-14",
+   "notesRu": "СМ. СТР. 1674-14",
    "page": "1674-13",
    "sec": "1674",
    "fig": 103
@@ -34975,7 +34975,7 @@
    "nameRu": "КРЫШКА",
    "qty": "1",
    "notes": "SEE PAGE 1674-14",
-   "notesRu": "SEE PAGE 1674-14",
+   "notesRu": "СМ. СТР. 1674-14",
    "page": "1674-13",
    "sec": "1674",
    "fig": 103
@@ -35407,7 +35407,7 @@
    "nameRu": "ДАТЧИК",
    "qty": "1",
    "notes": "SEE PAGE 1743-2",
-   "notesRu": "SEE PAGE 1743-2",
+   "notesRu": "СМ. СТР. 1743-2",
    "page": "1674-15",
    "sec": "1674",
    "fig": 105
@@ -35419,7 +35419,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 2162-8",
-   "notesRu": "SEE PAGE 2162-8",
+   "notesRu": "СМ. СТР. 2162-8",
    "page": "1674-15",
    "sec": "1674",
    "fig": 105
@@ -35431,7 +35431,7 @@
    "nameRu": "МОДУЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1674-4",
-   "notesRu": "SEE PAGE 1674-4",
+   "notesRu": "СМ. СТР. 1674-4",
    "page": "1674-15",
    "sec": "1674",
    "fig": 105
@@ -35491,7 +35491,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 0960-2",
-   "notesRu": "SEE PAGE 0960-2",
+   "notesRu": "СМ. СТР. 0960-2",
    "page": "1674-15",
    "sec": "1674",
    "fig": 105
@@ -35503,7 +35503,7 @@
    "nameRu": "КЛАПАН УПРАВЛЕНИЯ",
    "qty": "1",
    "notes": "SEE PAGE 3762-2",
-   "notesRu": "SEE PAGE 3762-2",
+   "notesRu": "СМ. СТР. 3762-2",
    "page": "1674-15",
    "sec": "1674",
    "fig": 105
@@ -35959,7 +35959,7 @@
    "nameRu": "КОРОБКА",
    "qty": "1",
    "notes": "SEE PAGE 3743-12",
-   "notesRu": "SEE PAGE 3743-12",
+   "notesRu": "СМ. СТР. 3743-12",
    "page": "1674-19",
    "sec": "1674",
    "fig": 107
@@ -36007,7 +36007,7 @@
    "nameRu": "МОДУЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1674-14",
-   "notesRu": "SEE PAGE 1674-14",
+   "notesRu": "СМ. СТР. 1674-14",
    "page": "1674-19",
    "sec": "1674",
    "fig": 107
@@ -36019,7 +36019,7 @@
    "nameRu": "МОДУЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1674-4",
-   "notesRu": "SEE PAGE 1674-4",
+   "notesRu": "СМ. СТР. 1674-4",
    "page": "1674-19",
    "sec": "1674",
    "fig": 107
@@ -36031,7 +36031,7 @@
    "nameRu": "МОДУЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1674-8",
-   "notesRu": "SEE PAGE 1674-8",
+   "notesRu": "СМ. СТР. 1674-8",
    "page": "1674-19",
    "sec": "1674",
    "fig": 107
@@ -36043,7 +36043,7 @@
    "nameRu": "ВЫКЛЮЧАТЕЛЬ",
    "qty": "1",
    "notes": "WHEN PC AND SCALE, SEE PAGE 1674-20",
-   "notesRu": "WHEN PC AND SCALE, SEE PAGE 1674-20",
+   "notesRu": "WHEN PC AND SCALE, СМ. СТР. 1674-20",
    "page": "1674-19",
    "sec": "1674",
    "fig": 107
@@ -36223,7 +36223,7 @@
    "nameRu": "МОДУЛЬ ДИСПЛЕЯ",
    "qty": "1",
    "notes": "SEE PAGE 1676-2",
-   "notesRu": "SEE PAGE 1676-2",
+   "notesRu": "СМ. СТР. 1676-2",
    "page": "1674-21",
    "sec": "1674",
    "fig": 108
@@ -36283,7 +36283,7 @@
    "nameRu": "ПЛАСТИНА",
    "qty": "1",
    "notes": "SEE PAGE 1832-2",
-   "notesRu": "SEE PAGE 1832-2",
+   "notesRu": "СМ. СТР. 1832-2",
    "page": "1674-23",
    "sec": "1674",
    "fig": 109
@@ -36295,7 +36295,7 @@
    "nameRu": "КРЕПЕЖНАЯ ДЕТАЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1832-2",
-   "notesRu": "SEE PAGE 1832-2",
+   "notesRu": "СМ. СТР. 1832-2",
    "page": "1674-23",
    "sec": "1674",
    "fig": 109
@@ -36679,7 +36679,7 @@
    "nameRu": "КРОНШТЕЙН",
    "qty": "1",
    "notes": "SEE PAGE 1676-4",
-   "notesRu": "SEE PAGE 1676-4",
+   "notesRu": "СМ. СТР. 1676-4",
    "page": "1676-3",
    "sec": "1676",
    "fig": 111
@@ -37423,7 +37423,7 @@
    "nameRu": "МОДУЛЬ ДИСПЛЕЯ",
    "qty": "1",
    "notes": "SEE PAGE 1676-2",
-   "notesRu": "SEE PAGE 1676-2",
+   "notesRu": "СМ. СТР. 1676-2",
    "page": "1676-5",
    "sec": "1676",
    "fig": 112
@@ -38455,7 +38455,7 @@
    "nameRu": "РЫЧАГ",
    "qty": "2",
    "notes": "SEE PAGE 1810-2",
-   "notesRu": "SEE PAGE 1810-2",
+   "notesRu": "СМ. СТР. 1810-2",
    "page": "1740-3",
    "sec": "1740",
    "fig": 116
@@ -39127,7 +39127,7 @@
    "nameRu": "ДАТЧИК",
    "qty": "1",
    "notes": "SEE PAGE 1674-12",
-   "notesRu": "SEE PAGE 1674-12",
+   "notesRu": "СМ. СТР. 1674-12",
    "page": "1740-5",
    "sec": "1740",
    "fig": 117
@@ -39403,7 +39403,7 @@
    "nameRu": "ЛЕСТНИЦА",
    "qty": "1",
    "notes": "INCL. ITEMS 10,16, 17,21, 28,29,32, 34, 42, 49, 50",
-   "notesRu": "INCL. ITEMS 10,16, 17,21, 28,29,32, 34, 42, 49, 50",
+   "notesRu": "ВКЛ. ПОЗ. 10,16, 17,21, 28,29,32, 34, 42, 49, 50",
    "page": "1740-5",
    "sec": "1740",
    "fig": 117
@@ -39535,7 +39535,7 @@
    "nameRu": "КРОНШТЕЙН",
    "qty": "1",
    "notes": "NO LONGER USED",
-   "notesRu": "NO LONGER USED",
+   "notesRu": "БОЛЬШЕ НЕ ИСПОЛЬЗУЕТСЯ",
    "page": "1740-9",
    "sec": "1740",
    "fig": 119
@@ -39991,7 +39991,7 @@
    "nameRu": "ПЛАСТИНА",
    "qty": "1",
    "notes": "SEE PAGE 1673-6",
-   "notesRu": "SEE PAGE 1673-6",
+   "notesRu": "СМ. СТР. 1673-6",
    "page": "1740-13",
    "sec": "1740",
    "fig": 121
@@ -40999,7 +40999,7 @@
    "nameRu": "ЦИЛИНДР",
    "qty": "2",
    "notes": "SEE PAGE 0965-2",
-   "notesRu": "SEE PAGE 0965-2",
+   "notesRu": "СМ. СТР. 0965-2",
    "page": "1743-3",
    "sec": "1743",
    "fig": 124
@@ -42367,7 +42367,7 @@
    "nameRu": "ВЫКЛЮЧАТЕЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1816-2",
-   "notesRu": "SEE PAGE 1816-2",
+   "notesRu": "СМ. СТР. 1816-2",
    "page": "1810-5",
    "sec": "1810",
    "fig": 128
@@ -42631,7 +42631,7 @@
    "nameRu": "БОЛТ С ГОЛОВКОЙ",
    "qty": "1",
    "notes": "SEE PAGE 0510-2",
-   "notesRu": "SEE PAGE 0510-2",
+   "notesRu": "СМ. СТР. 0510-2",
    "page": "1810-5",
    "sec": "1810",
    "fig": 128
@@ -44347,7 +44347,7 @@
    "nameRu": "РУЧКА",
    "qty": "1",
    "notes": "SEE PAGE 1813-2",
-   "notesRu": "SEE PAGE 1813-2",
+   "notesRu": "СМ. СТР. 1813-2",
    "page": "1813-5",
    "sec": "1813",
    "fig": 131
@@ -44539,7 +44539,7 @@
    "nameRu": "LOUVER",
    "qty": "8",
    "notes": "SEE PAGE 1810-6",
-   "notesRu": "SEE PAGE 1810-6",
+   "notesRu": "СМ. СТР. 1810-6",
    "page": "1816-3",
    "sec": "1816",
    "fig": 132
@@ -44551,7 +44551,7 @@
    "nameRu": "ПЕДАЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1011-2",
-   "notesRu": "SEE PAGE 1011-2",
+   "notesRu": "СМ. СТР. 1011-2",
    "page": "1816-3",
    "sec": "1816",
    "fig": 132
@@ -44563,7 +44563,7 @@
    "nameRu": "ПЕДАЛЬ",
    "qty": "2",
    "notes": "SEE PAGE 1674-16",
-   "notesRu": "SEE PAGE 1674-16",
+   "notesRu": "СМ. СТР. 1674-16",
    "page": "1816-3",
    "sec": "1816",
    "fig": 132
@@ -44587,7 +44587,7 @@
    "nameRu": "ПРИБОРНАЯ ПАНЕЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1831-2",
-   "notesRu": "SEE PAGE 1831-2",
+   "notesRu": "СМ. СТР. 1831-2",
    "page": "1816-3",
    "sec": "1816",
    "fig": 132
@@ -45631,7 +45631,7 @@
    "nameRu": "ПРИБОРНАЯ ПАНЕЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1674-10",
-   "notesRu": "SEE PAGE 1674-10",
+   "notesRu": "СМ. СТР. 1674-10",
    "page": "1821-7",
    "sec": "1821",
    "fig": 134
@@ -45655,7 +45655,7 @@
    "nameRu": "ВЫКЛЮЧАТЕЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1674-10",
-   "notesRu": "SEE PAGE 1674-10",
+   "notesRu": "СМ. СТР. 1674-10",
    "page": "1821-7",
    "sec": "1821",
    "fig": 134
@@ -45667,7 +45667,7 @@
    "nameRu": "ПЕЧАТНАЯ ПЛАТА",
    "qty": "1",
    "notes": "SEE PAGE 1674-10",
-   "notesRu": "SEE PAGE 1674-10",
+   "notesRu": "СМ. СТР. 1674-10",
    "page": "1821-7",
    "sec": "1821",
    "fig": 134
@@ -45679,7 +45679,7 @@
    "nameRu": "МНОГОФУНКЦИОНАЛЬНЫЙ КОНТРОЛЛЕР",
    "qty": "2",
    "notes": "SEE PAGE 1674-10",
-   "notesRu": "SEE PAGE 1674-10",
+   "notesRu": "СМ. СТР. 1674-10",
    "page": "1821-7",
    "sec": "1821",
    "fig": 134
@@ -45703,7 +45703,7 @@
    "nameRu": "МОДУЛЬ ДИСПЛЕЯ",
    "qty": "1",
    "notes": "SEE PAGE 1674-8",
-   "notesRu": "SEE PAGE 1674-8",
+   "notesRu": "СМ. СТР. 1674-8",
    "page": "1821-7",
    "sec": "1821",
    "fig": 134
@@ -45883,7 +45883,7 @@
    "nameRu": "ПРИБОРНАЯ ПАНЕЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1674-10",
-   "notesRu": "SEE PAGE 1674-10",
+   "notesRu": "СМ. СТР. 1674-10",
    "page": "1821-7",
    "sec": "1821",
    "fig": 134
@@ -45907,7 +45907,7 @@
    "nameRu": "ПЕЧАТНАЯ ПЛАТА",
    "qty": "1",
    "notes": "SEE PAGE 1674-10",
-   "notesRu": "SEE PAGE 1674-10",
+   "notesRu": "СМ. СТР. 1674-10",
    "page": "1821-7",
    "sec": "1821",
    "fig": 134
@@ -45919,7 +45919,7 @@
    "nameRu": "МНОГОФУНКЦИОНАЛЬНЫЙ КОНТРОЛЛЕР",
    "qty": "1",
    "notes": "SEE PAGE 1674-10",
-   "notesRu": "SEE PAGE 1674-10",
+   "notesRu": "СМ. СТР. 1674-10",
    "page": "1821-7",
    "sec": "1821",
    "fig": 134
@@ -47959,7 +47959,7 @@
    "nameRu": "СИДЕНЬЕ В СБОРЕ",
    "qty": "1",
    "notes": "AIRVENT, INCL ITEMS 1-35 SEE ALSO PAGE 1821-20",
-   "notesRu": "AIRVENT, INCL ITEMS 1-35 SEE ALSO PAGE 1821-20",
+   "notesRu": "AIRVENT, ВКЛ. ПОЗ. 1-35 СМ. ТАКЖЕ СТР. 1821-20",
    "page": "1821-19",
    "sec": "1821",
    "fig": 138
@@ -48715,7 +48715,7 @@
    "nameRu": "СИДЕНЬЕ В СБОРЕ",
    "qty": "1",
    "notes": "AIRVENT, INCL ITMES 1-61, SEE ALSO PAGE 1821-18",
-   "notesRu": "AIRVENT, INCL ITMES 1-61, SEE ALSO PAGE 1821-18",
+   "notesRu": "AIRVENT, INCL ITMES 1-61, СМ. ТАКЖЕ СТР. 1821-18",
    "page": "1821-21",
    "sec": "1821",
    "fig": 138
@@ -49159,7 +49159,7 @@
    "nameRu": "ПАНЕЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1831-2",
-   "notesRu": "SEE PAGE 1831-2",
+   "notesRu": "СМ. СТР. 1831-2",
    "page": "1832-3",
    "sec": "1832",
    "fig": 140
@@ -49207,7 +49207,7 @@
    "nameRu": "КОМПРЕССОР",
    "qty": "1",
    "notes": "SEE PAGE 1832-4",
-   "notesRu": "SEE PAGE 1832-4",
+   "notesRu": "СМ. СТР. 1832-4",
    "page": "1832-3",
    "sec": "1832",
    "fig": 140
@@ -49291,7 +49291,7 @@
    "nameRu": "КОЖУХ",
    "qty": "1",
    "notes": "SEE PAGE 0510-2",
-   "notesRu": "SEE PAGE 0510-2",
+   "notesRu": "СМ. СТР. 0510-2",
    "page": "1832-3",
    "sec": "1832",
    "fig": 140
@@ -49339,7 +49339,7 @@
    "nameRu": "РАДИАТОР",
    "qty": "1",
    "notes": "SEE PAGE 0510-2",
-   "notesRu": "SEE PAGE 0510-2",
+   "notesRu": "СМ. СТР. 0510-2",
    "page": "1832-3",
    "sec": "1832",
    "fig": 140
@@ -50731,7 +50731,7 @@
    "nameRu": "ДЕРЖАТЕЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 3163-4",
-   "notesRu": "SEE PAGE 3163-4",
+   "notesRu": "СМ. СТР. 3163-4",
    "page": "1913-3",
    "sec": "1913",
    "fig": 143
@@ -51115,7 +51115,7 @@
    "nameRu": "КРОНШТЕЙН",
    "qty": "1",
    "notes": "NO LONGER USED",
-   "notesRu": "NO LONGER USED",
+   "notesRu": "БОЛЬШЕ НЕ ИСПОЛЬЗУЕТСЯ",
    "page": "2003-3",
    "sec": "2003",
    "fig": 146
@@ -51175,7 +51175,7 @@
    "nameRu": "ЛАМПА",
    "qty": "1",
    "notes": "SEE PAGE 1674-6 ITEM 8",
-   "notesRu": "SEE PAGE 1674-6 ITEM 8",
+   "notesRu": "СМ. СТР. 1674-6 ПОЗ. 8",
    "page": "2003-5",
    "sec": "2003",
    "fig": 147
@@ -51595,7 +51595,7 @@
    "nameRu": "БЛОК ПРЕДОХРАНИТЕЛЕЙ",
    "qty": "1",
    "notes": "SEE PAGE 1671-2",
-   "notesRu": "SEE PAGE 1671-2",
+   "notesRu": "СМ. СТР. 1671-2",
    "page": "2003-5",
    "sec": "2003",
    "fig": 147
@@ -51691,7 +51691,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ ШЛАНГ",
    "qty": "1",
    "notes": "SEE PAGE 2003-8",
-   "notesRu": "SEE PAGE 2003-8",
+   "notesRu": "СМ. СТР. 2003-8",
    "page": "2003-7",
    "sec": "2003",
    "fig": 147
@@ -51943,7 +51943,7 @@
    "nameRu": "ПЛАСТИНА",
    "qty": "1",
    "notes": "SEE PAGE 0530-2",
-   "notesRu": "SEE PAGE 0530-2",
+   "notesRu": "СМ. СТР. 0530-2",
    "page": "2003-7",
    "sec": "2003",
    "fig": 147
@@ -52231,7 +52231,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ НАСОС",
    "qty": "1",
    "notes": "SEE PAGE 2161-2",
-   "notesRu": "SEE PAGE 2161-2",
+   "notesRu": "СМ. СТР. 2161-2",
    "page": "2160-3",
    "sec": "2160",
    "fig": 148
@@ -52423,7 +52423,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ ШЛАНГ (ИЗГОТОВИТЬ)",
    "qty": "1",
    "notes": "SEE PAGE 0510-4 ITEMS 11,12,29,31,32,39",
-   "notesRu": "SEE PAGE 0510-4 ITEMS 11,12,29,31,32,39",
+   "notesRu": "СМ. СТР. 0510-4 ITEMS 11,12,29,31,32,39",
    "page": "2160-3",
    "sec": "2160",
    "fig": 148
@@ -52543,7 +52543,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 2162-2",
-   "notesRu": "SEE PAGE 2162-2",
+   "notesRu": "СМ. СТР. 2162-2",
    "page": "2160-3",
    "sec": "2160",
    "fig": 148
@@ -52627,7 +52627,7 @@
    "nameRu": "КЛАПАН УПРАВЛЕНИЯ",
    "qty": "1",
    "notes": "SEE PAGE 3762-2",
-   "notesRu": "SEE PAGE 3762-2",
+   "notesRu": "СМ. СТР. 3762-2",
    "page": "2160-3",
    "sec": "2160",
    "fig": 148
@@ -52747,7 +52747,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ МОТОР",
    "qty": "1",
    "notes": "SEE PAGE 2167-2",
-   "notesRu": "SEE PAGE 2167-2",
+   "notesRu": "СМ. СТР. 2167-2",
    "page": "2160-5",
    "sec": "2160",
    "fig": 149
@@ -52759,7 +52759,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ БАЧОК",
    "qty": "1",
    "notes": "SEE PAGE 2164-2",
-   "notesRu": "SEE PAGE 2164-2",
+   "notesRu": "СМ. СТР. 2164-2",
    "page": "2160-5",
    "sec": "2160",
    "fig": 149
@@ -52771,7 +52771,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ НАСОС",
    "qty": "1",
    "notes": "SEE PAGE 2161-4",
-   "notesRu": "SEE PAGE 2161-4",
+   "notesRu": "СМ. СТР. 2161-4",
    "page": "2160-5",
    "sec": "2160",
    "fig": 149
@@ -52783,7 +52783,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ НАСОС",
    "qty": "1",
    "notes": "SEE PAGE 2161-2",
-   "notesRu": "SEE PAGE 2161-2",
+   "notesRu": "СМ. СТР. 2161-2",
    "page": "2160-5",
    "sec": "2160",
    "fig": 149
@@ -53323,7 +53323,7 @@
    "nameRu": "СТВОРКА",
    "qty": "1",
    "notes": "SEE PAGE 1740-12",
-   "notesRu": "SEE PAGE 1740-12",
+   "notesRu": "СМ. СТР. 1740-12",
    "page": "2160-11",
    "sec": "2160",
    "fig": 152
@@ -53335,7 +53335,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ БАЧОК",
    "qty": "1",
    "notes": "SEE PAGE 2164-2",
-   "notesRu": "SEE PAGE 2164-2",
+   "notesRu": "СМ. СТР. 2164-2",
    "page": "2160-11",
    "sec": "2160",
    "fig": 152
@@ -53371,7 +53371,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ НАСОС",
    "qty": "1",
    "notes": "SEE PAGE 2161-2",
-   "notesRu": "SEE PAGE 2161-2",
+   "notesRu": "СМ. СТР. 2161-2",
    "page": "2160-11",
    "sec": "2160",
    "fig": 152
@@ -53431,7 +53431,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 2162-4",
-   "notesRu": "SEE PAGE 2162-4",
+   "notesRu": "СМ. СТР. 2162-4",
    "page": "2160-11",
    "sec": "2160",
    "fig": 152
@@ -53491,7 +53491,7 @@
    "nameRu": "ГИДРОЦИЛИНДР",
    "qty": "1",
    "notes": "SEE PAGE 2160-8",
-   "notesRu": "SEE PAGE 2160-8",
+   "notesRu": "СМ. СТР. 2160-8",
    "page": "2160-11",
    "sec": "2160",
    "fig": 152
@@ -53683,7 +53683,7 @@
    "nameRu": "СТВОРКА",
    "qty": "1",
    "notes": "SEE PAGE 1740-14",
-   "notesRu": "SEE PAGE 1740-14",
+   "notesRu": "СМ. СТР. 1740-14",
    "page": "2160-13",
    "sec": "2160",
    "fig": 153
@@ -53731,7 +53731,7 @@
    "nameRu": "ГИДРОЦИЛИНДР",
    "qty": "1",
    "notes": "SEE PAGE 2160-16",
-   "notesRu": "SEE PAGE 2160-16",
+   "notesRu": "СМ. СТР. 2160-16",
    "page": "2160-13",
    "sec": "2160",
    "fig": 153
@@ -53791,7 +53791,7 @@
    "nameRu": "ГИДРОЦИЛИНДР",
    "qty": "1",
    "notes": "SEE PAGE 2160-8",
-   "notesRu": "SEE PAGE 2160-8",
+   "notesRu": "СМ. СТР. 2160-8",
    "page": "2160-13",
    "sec": "2160",
    "fig": 153
@@ -53863,7 +53863,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 2162-8",
-   "notesRu": "SEE PAGE 2162-8",
+   "notesRu": "СМ. СТР. 2162-8",
    "page": "2160-13",
    "sec": "2160",
    "fig": 153
@@ -54103,7 +54103,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 3762-2",
-   "notesRu": "SEE PAGE 3762-2",
+   "notesRu": "СМ. СТР. 3762-2",
    "page": "2160-21",
    "sec": "2160",
    "fig": 156
@@ -54115,7 +54115,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 2162-2",
-   "notesRu": "SEE PAGE 2162-2",
+   "notesRu": "СМ. СТР. 2162-2",
    "page": "2160-21",
    "sec": "2160",
    "fig": 156
@@ -54355,7 +54355,7 @@
    "nameRu": "ГИДРОЦИЛИНДР",
    "qty": "1",
    "notes": "SEE PAGE 2160-6",
-   "notesRu": "SEE PAGE 2160-6",
+   "notesRu": "СМ. СТР. 2160-6",
    "page": "2160-21",
    "sec": "2160",
    "fig": 156
@@ -54403,7 +54403,7 @@
    "nameRu": "РУЧКА",
    "qty": "1",
    "notes": "SEE PAGE 1740-5",
-   "notesRu": "SEE PAGE 1740-5",
+   "notesRu": "СМ. СТР. 1740-5",
    "page": "2160-21",
    "sec": "2160",
    "fig": 156
@@ -54451,7 +54451,7 @@
    "nameRu": "СТУПЕНЬ",
    "qty": "1",
    "notes": "SEE PAGE 1740-5",
-   "notesRu": "SEE PAGE 1740-5",
+   "notesRu": "СМ. СТР. 1740-5",
    "page": "2160-21",
    "sec": "2160",
    "fig": 156
@@ -54487,7 +54487,7 @@
    "nameRu": "КАБЕЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1674-12",
-   "notesRu": "SEE PAGE 1674-12",
+   "notesRu": "СМ. СТР. 1674-12",
    "page": "2160-21",
    "sec": "2160",
    "fig": 156
@@ -54499,7 +54499,7 @@
    "nameRu": "ДАТЧИК",
    "qty": "1",
    "notes": "SEE PAGE 1674-12",
-   "notesRu": "SEE PAGE 1674-12",
+   "notesRu": "СМ. СТР. 1674-12",
    "page": "2160-21",
    "sec": "2160",
    "fig": 156
@@ -54535,7 +54535,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ БАЧОК",
    "qty": "1",
    "notes": "SEE PAGE 2164-2",
-   "notesRu": "SEE PAGE 2164-2",
+   "notesRu": "СМ. СТР. 2164-2",
    "page": "2160-23",
    "sec": "2160",
    "fig": 157
@@ -54811,7 +54811,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ БАЧОК",
    "qty": "1",
    "notes": "SEE PAGE 2164-2",
-   "notesRu": "SEE PAGE 2164-2",
+   "notesRu": "СМ. СТР. 2164-2",
    "page": "2160-25",
    "sec": "2160",
    "fig": 158
@@ -55075,7 +55075,7 @@
    "nameRu": "РАМА",
    "qty": "1",
    "notes": "SEE PAGE 2160-22",
-   "notesRu": "SEE PAGE 2160-22",
+   "notesRu": "СМ. СТР. 2160-22",
    "page": "2160-25",
    "sec": "2160",
    "fig": 158
@@ -55183,7 +55183,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ БАЧОК",
    "qty": "1",
    "notes": "SEE PAGE 2164-2,3A,3C,3E",
-   "notesRu": "SEE PAGE 2164-2,3A,3C,3E",
+   "notesRu": "СМ. СТР. 2164-2,3A,3C,3E",
    "page": "2160-25B",
    "sec": "2160",
    "fig": 159
@@ -55195,7 +55195,7 @@
    "nameRu": "САПУН",
    "qty": "1",
    "notes": "SEE PAGE 2164-3C-3E",
-   "notesRu": "SEE PAGE 2164-3C-3E",
+   "notesRu": "СМ. СТР. 2164-3C-3E",
    "page": "2160-25B",
    "sec": "2160",
    "fig": 159
@@ -55399,7 +55399,7 @@
    "nameRu": "САПУН",
    "qty": "1",
    "notes": "DRYER, SEE PAGE 2164-3C,3E",
-   "notesRu": "DRYER, SEE PAGE 2164-3C,3E",
+   "notesRu": "DRYER, СМ. СТР. 2164-3C,3E",
    "page": "2160-25B",
    "sec": "2160",
    "fig": 159
@@ -56935,7 +56935,7 @@
    "nameRu": "КАБЕЛЬ",
    "qty": "7",
    "notes": "SEE PAGE 1674-12",
-   "notesRu": "SEE PAGE 1674-12",
+   "notesRu": "СМ. СТР. 1674-12",
    "page": "2162-3",
    "sec": "2162",
    "fig": 164
@@ -57943,7 +57943,7 @@
    "nameRu": "ОПОРА",
    "qty": "1",
    "notes": "SEE PAGE 2160-10",
-   "notesRu": "SEE PAGE 2160-10",
+   "notesRu": "СМ. СТР. 2160-10",
    "page": "2162-9",
    "sec": "2162",
    "fig": 164
@@ -57955,7 +57955,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ ШЛАНГ (ИЗГОТОВИТЬ)",
    "qty": "1",
    "notes": "SEE PAGE 2160-10 ITEM 7",
-   "notesRu": "SEE PAGE 2160-10 ITEM 7",
+   "notesRu": "СМ. СТР. 2160-10 ПОЗ. 7",
    "page": "2163-3",
    "sec": "2163",
    "fig": 165
@@ -57967,7 +57967,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ ШЛАНГ (ИЗГОТОВИТЬ)",
    "qty": "1",
    "notes": "SEE PAGE 2160-10 ITEM 4",
-   "notesRu": "SEE PAGE 2160-10 ITEM 4",
+   "notesRu": "СМ. СТР. 2160-10 ПОЗ. 4",
    "page": "2163-3",
    "sec": "2163",
    "fig": 165
@@ -57979,7 +57979,7 @@
    "nameRu": "ПАКЕТ КЛАПАНОВ",
    "qty": "1",
    "notes": "SEE PAGE 2162-8",
-   "notesRu": "SEE PAGE 2162-8",
+   "notesRu": "СМ. СТР. 2162-8",
    "page": "2163-3",
    "sec": "2163",
    "fig": 165
@@ -58111,7 +58111,7 @@
    "nameRu": "ШЛАНГ",
    "qty": "1",
    "notes": "SEE PAGE 2163-4 ITEM 18",
-   "notesRu": "SEE PAGE 2163-4 ITEM 18",
+   "notesRu": "СМ. СТР. 2163-4 ПОЗ. 18",
    "page": "2163-3",
    "sec": "2163",
    "fig": 165
@@ -58267,7 +58267,7 @@
    "nameRu": "ГИДРОЦИЛИНДР",
    "qty": "4",
    "notes": "SEE PAGE 2160-18",
-   "notesRu": "SEE PAGE 2160-18",
+   "notesRu": "СМ. СТР. 2160-18",
    "page": "2163-5",
    "sec": "2163",
    "fig": 166
@@ -58447,7 +58447,7 @@
    "nameRu": "ГИДРОЦИЛИНДР",
    "qty": "1",
    "notes": "SEE PAGE 2160-16",
-   "notesRu": "SEE PAGE 2160-16",
+   "notesRu": "СМ. СТР. 2160-16",
    "page": "2163-5",
    "sec": "2163",
    "fig": 166
@@ -58459,7 +58459,7 @@
    "nameRu": "ЩИТ",
    "qty": "1",
    "notes": "SEE PAGE 1740-14",
-   "notesRu": "SEE PAGE 1740-14",
+   "notesRu": "СМ. СТР. 1740-14",
    "page": "2163-5",
    "sec": "2163",
    "fig": 166
@@ -58663,7 +58663,7 @@
    "nameRu": "ГИДРОЦИЛИНДР",
    "qty": "6",
    "notes": "SEE PAGE 2160-18",
-   "notesRu": "SEE PAGE 2160-18",
+   "notesRu": "СМ. СТР. 2160-18",
    "page": "2163-7",
    "sec": "2163",
    "fig": 167
@@ -58879,7 +58879,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ БАЧОК",
    "qty": "1",
    "notes": "SEE PAGE 2164-2",
-   "notesRu": "SEE PAGE 2164-2",
+   "notesRu": "СМ. СТР. 2164-2",
    "page": "2163-9",
    "sec": "2163",
    "fig": 168
@@ -58891,7 +58891,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ НАСОС",
    "qty": "1",
    "notes": "SEE PAGE 2161-2",
-   "notesRu": "SEE PAGE 2161-2",
+   "notesRu": "СМ. СТР. 2161-2",
    "page": "2163-9",
    "sec": "2163",
    "fig": 168
@@ -58951,7 +58951,7 @@
    "nameRu": "РАМА",
    "qty": "1",
    "notes": "SEE PAGE 1740-12",
-   "notesRu": "SEE PAGE 1740-12",
+   "notesRu": "СМ. СТР. 1740-12",
    "page": "2163-9",
    "sec": "2163",
    "fig": 168
@@ -59239,7 +59239,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ БАЧОК",
    "qty": "1",
    "notes": "SEE PAGE 2164-2",
-   "notesRu": "SEE PAGE 2164-2",
+   "notesRu": "СМ. СТР. 2164-2",
    "page": "2163-11",
    "sec": "2163",
    "fig": 169
@@ -59251,7 +59251,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ НАСОС",
    "qty": "1",
    "notes": "SEE PAGE 2161-2",
-   "notesRu": "SEE PAGE 2161-2",
+   "notesRu": "СМ. СТР. 2161-2",
    "page": "2163-11",
    "sec": "2163",
    "fig": 169
@@ -59311,7 +59311,7 @@
    "nameRu": "РАМА",
    "qty": "1",
    "notes": "SEE PAGE 1740-12",
-   "notesRu": "SEE PAGE 1740-12",
+   "notesRu": "СМ. СТР. 1740-12",
    "page": "2163-11",
    "sec": "2163",
    "fig": 169
@@ -61687,7 +61687,7 @@
    "nameRu": "BACK-UP RING",
    "qty": "1",
    "notes": "(NO LONGER IN USE)",
-   "notesRu": "(NO LONGER IN USE)",
+   "notesRu": "(БОЛЬШЕ НЕ ИСПОЛЬЗУЕТСЯ)",
    "page": "3163-3",
    "sec": "3163",
    "fig": 172
@@ -61699,7 +61699,7 @@
    "nameRu": "УПЛОТНИТЕЛЬНОЕ КОЛЬЦО",
    "qty": "1",
    "notes": "(NO LONGER IN USE)",
-   "notesRu": "(NO LONGER IN USE)",
+   "notesRu": "(БОЛЬШЕ НЕ ИСПОЛЬЗУЕТСЯ)",
    "page": "3163-3",
    "sec": "3163",
    "fig": 172
@@ -61723,7 +61723,7 @@
    "nameRu": "ПАКЕТ КЛАПАНОВ",
    "qty": "1",
    "notes": "SEE PAGE 3762-2",
-   "notesRu": "SEE PAGE 3762-2",
+   "notesRu": "СМ. СТР. 3762-2",
    "page": "3163-3",
    "sec": "3163",
    "fig": 172
@@ -61771,7 +61771,7 @@
    "nameRu": "КЛАПАН УПРАВЛЕНИЯ",
    "qty": "1",
    "notes": "SEE PAGE 3762-2",
-   "notesRu": "SEE PAGE 3762-2",
+   "notesRu": "СМ. СТР. 3762-2",
    "page": "3163-5",
    "sec": "3163",
    "fig": 173
@@ -61795,7 +61795,7 @@
    "nameRu": "BACK-UP RING",
    "qty": "5",
    "notes": "(NO LONGER IN USE)",
-   "notesRu": "(NO LONGER IN USE)",
+   "notesRu": "(БОЛЬШЕ НЕ ИСПОЛЬЗУЕТСЯ)",
    "page": "3163-5",
    "sec": "3163",
    "fig": 173
@@ -61807,7 +61807,7 @@
    "nameRu": "УПЛОТНИТЕЛЬНОЕ КОЛЬЦО",
    "qty": "5",
    "notes": "(NO LONGER IN USE)",
-   "notesRu": "(NO LONGER IN USE)",
+   "notesRu": "(БОЛЬШЕ НЕ ИСПОЛЬЗУЕТСЯ)",
    "page": "3163-5",
    "sec": "3163",
    "fig": 173
@@ -62275,7 +62275,7 @@
    "nameRu": "ЦИЛИНДР",
    "qty": "2",
    "notes": "SEE PAGE 0965-2",
-   "notesRu": "SEE PAGE 0965-2",
+   "notesRu": "СМ. СТР. 0965-2",
    "page": "3201-3",
    "sec": "3201",
    "fig": 174
@@ -62467,7 +62467,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ БАЧОК",
    "qty": "1",
    "notes": "SEE PAGE 2164-2",
-   "notesRu": "SEE PAGE 2164-2",
+   "notesRu": "СМ. СТР. 2164-2",
    "page": "3260-3",
    "sec": "3260",
    "fig": 175
@@ -62479,7 +62479,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ НАСОС",
    "qty": "1",
    "notes": "SEE PAGE 2161-2",
-   "notesRu": "SEE PAGE 2161-2",
+   "notesRu": "СМ. СТР. 2161-2",
    "page": "3260-3",
    "sec": "3260",
    "fig": 175
@@ -62491,7 +62491,7 @@
    "nameRu": "ШТУЦЕР",
    "qty": "1",
    "notes": "SEE PAGE 2160-2",
-   "notesRu": "SEE PAGE 2160-2",
+   "notesRu": "СМ. СТР. 2160-2",
    "page": "3260-3",
    "sec": "3260",
    "fig": 175
@@ -62515,7 +62515,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 2162-6",
-   "notesRu": "SEE PAGE 2162-6",
+   "notesRu": "СМ. СТР. 2162-6",
    "page": "3260-3",
    "sec": "3260",
    "fig": 175
@@ -62575,7 +62575,7 @@
    "nameRu": "ГИДРОЦИЛИНДР",
    "qty": "2",
    "notes": "SEE PAGE 0965-2",
-   "notesRu": "SEE PAGE 0965-2",
+   "notesRu": "СМ. СТР. 0965-2",
    "page": "3260-3",
    "sec": "3260",
    "fig": 175
@@ -62635,7 +62635,7 @@
    "nameRu": "БУЛЬДОЗЕРНЫЙ ОТВАЛ",
    "qty": "1",
    "notes": "SEE PAGE 3201-2",
-   "notesRu": "SEE PAGE 3201-2",
+   "notesRu": "СМ. СТР. 3201-2",
    "page": "3260-3",
    "sec": "3260",
    "fig": 175
@@ -62671,7 +62671,7 @@
    "nameRu": "ARMREST CONSOLE",
    "qty": "1",
    "notes": "SEE PAGE 1674-10",
-   "notesRu": "SEE PAGE 1674-10",
+   "notesRu": "СМ. СТР. 1674-10",
    "page": "3260-3",
    "sec": "3260",
    "fig": 175
@@ -62683,7 +62683,7 @@
    "nameRu": "ВЫКЛЮЧАТЕЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1674-10 ITEM 8",
-   "notesRu": "SEE PAGE 1674-10 ITEM 8",
+   "notesRu": "СМ. СТР. 1674-10 ПОЗ. 8",
    "page": "3260-3",
    "sec": "3260",
    "fig": 175
@@ -63007,7 +63007,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ БАЧОК",
    "qty": "1",
    "notes": "SEE PAGE 2164-2",
-   "notesRu": "SEE PAGE 2164-2",
+   "notesRu": "СМ. СТР. 2164-2",
    "page": "3260-5",
    "sec": "3260",
    "fig": 176
@@ -63019,7 +63019,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ НАСОС",
    "qty": "1",
    "notes": "SEE PAGE 2161-2",
-   "notesRu": "SEE PAGE 2161-2",
+   "notesRu": "СМ. СТР. 2161-2",
    "page": "3260-5",
    "sec": "3260",
    "fig": 176
@@ -63031,7 +63031,7 @@
    "nameRu": "ШТУЦЕР",
    "qty": "1",
    "notes": "SEE PAGE 2160-2",
-   "notesRu": "SEE PAGE 2160-2",
+   "notesRu": "СМ. СТР. 2160-2",
    "page": "3260-5",
    "sec": "3260",
    "fig": 176
@@ -63115,7 +63115,7 @@
    "nameRu": "ГИДРОЦИЛИНДР",
    "qty": "2",
    "notes": "SEE PAGE 0965-2",
-   "notesRu": "SEE PAGE 0965-2",
+   "notesRu": "СМ. СТР. 0965-2",
    "page": "3260-5",
    "sec": "3260",
    "fig": 176
@@ -63175,7 +63175,7 @@
    "nameRu": "БУЛЬДОЗЕРНЫЙ ОТВАЛ",
    "qty": "1",
    "notes": "SEE PAGE 3201-2",
-   "notesRu": "SEE PAGE 3201-2",
+   "notesRu": "СМ. СТР. 3201-2",
    "page": "3260-5",
    "sec": "3260",
    "fig": 176
@@ -63211,7 +63211,7 @@
    "nameRu": "ПРИБОРНАЯ ПАНЕЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1674-10",
-   "notesRu": "SEE PAGE 1674-10",
+   "notesRu": "СМ. СТР. 1674-10",
    "page": "3260-5",
    "sec": "3260",
    "fig": 176
@@ -63223,7 +63223,7 @@
    "nameRu": "ВЫКЛЮЧАТЕЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1674-10 ITEM 8",
-   "notesRu": "SEE PAGE 1674-10 ITEM 8",
+   "notesRu": "СМ. СТР. 1674-10 ПОЗ. 8",
    "page": "3260-5",
    "sec": "3260",
    "fig": 176
@@ -63511,7 +63511,7 @@
    "nameRu": "ПАКЕТ КЛАПАНОВ",
    "qty": "1",
    "notes": "SEE PAGE 3260-6",
-   "notesRu": "SEE PAGE 3260-6",
+   "notesRu": "СМ. СТР. 3260-6",
    "page": "3260-5",
    "sec": "3260",
    "fig": 176
@@ -63619,7 +63619,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 3762-2",
-   "notesRu": "SEE PAGE 3762-2",
+   "notesRu": "СМ. СТР. 3762-2",
    "page": "3260-5",
    "sec": "3260",
    "fig": 176
@@ -63715,7 +63715,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ БАЧОК",
    "qty": "1",
    "notes": "SEE PAGE 2164-2",
-   "notesRu": "SEE PAGE 2164-2",
+   "notesRu": "СМ. СТР. 2164-2",
    "page": "3260-5B",
    "sec": "3260",
    "fig": 177
@@ -63727,7 +63727,7 @@
    "nameRu": "ГИДРАВЛИЧЕСКИЙ НАСОС",
    "qty": "1",
    "notes": "SEE PAGE 2161-2",
-   "notesRu": "SEE PAGE 2161-2",
+   "notesRu": "СМ. СТР. 2161-2",
    "page": "3260-5B",
    "sec": "3260",
    "fig": 177
@@ -63739,7 +63739,7 @@
    "nameRu": "ШТУЦЕР",
    "qty": "1",
    "notes": "SEE PAGE 2160-2",
-   "notesRu": "SEE PAGE 2160-2",
+   "notesRu": "СМ. СТР. 2160-2",
    "page": "3260-5B",
    "sec": "3260",
    "fig": 177
@@ -63823,7 +63823,7 @@
    "nameRu": "ГИДРОЦИЛИНДР",
    "qty": "2",
    "notes": "SEE PAGE 0965-2",
-   "notesRu": "SEE PAGE 0965-2",
+   "notesRu": "СМ. СТР. 0965-2",
    "page": "3260-5B",
    "sec": "3260",
    "fig": 177
@@ -63883,7 +63883,7 @@
    "nameRu": "БУЛЬДОЗЕРНЫЙ ОТВАЛ",
    "qty": "1",
    "notes": "SEE PAGE 3201-2",
-   "notesRu": "SEE PAGE 3201-2",
+   "notesRu": "СМ. СТР. 3201-2",
    "page": "3260-5B",
    "sec": "3260",
    "fig": 177
@@ -63919,7 +63919,7 @@
    "nameRu": "ПРИБОРНАЯ ПАНЕЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1674-10",
-   "notesRu": "SEE PAGE 1674-10",
+   "notesRu": "СМ. СТР. 1674-10",
    "page": "3260-5B",
    "sec": "3260",
    "fig": 177
@@ -63931,7 +63931,7 @@
    "nameRu": "ВЫКЛЮЧАТЕЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1674-10 ITEM 8",
-   "notesRu": "SEE PAGE 1674-10 ITEM 8",
+   "notesRu": "СМ. СТР. 1674-10 ПОЗ. 8",
    "page": "3260-5B",
    "sec": "3260",
    "fig": 177
@@ -64207,7 +64207,7 @@
    "nameRu": "ПАКЕТ КЛАПАНОВ",
    "qty": "1",
    "notes": "SEE PAGE 3260-6",
-   "notesRu": "SEE PAGE 3260-6",
+   "notesRu": "СМ. СТР. 3260-6",
    "page": "3260-5B",
    "sec": "3260",
    "fig": 177
@@ -64327,7 +64327,7 @@
    "nameRu": "КЛАПАН",
    "qty": "1",
    "notes": "SEE PAGE 3762-2",
-   "notesRu": "SEE PAGE 3762-2",
+   "notesRu": "СМ. СТР. 3762-2",
    "page": "3260-5B",
    "sec": "3260",
    "fig": 177
@@ -69739,7 +69739,7 @@
    "nameRu": "КАБЕЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1674-18",
-   "notesRu": "SEE PAGE 1674-18",
+   "notesRu": "СМ. СТР. 1674-18",
    "page": "3743-13",
    "sec": "3743",
    "fig": 199
@@ -69799,7 +69799,7 @@
    "nameRu": "КАБЕЛЬ",
    "qty": "1",
    "notes": "SEE PAGE 1674-18",
-   "notesRu": "SEE PAGE 1674-18",
+   "notesRu": "СМ. СТР. 1674-18",
    "page": "3743-15",
    "sec": "3743",
    "fig": 200
@@ -69859,7 +69859,7 @@
    "nameRu": "ДАТЧИК",
    "qty": "1",
    "notes": "SEE PAGE 3743-12",
-   "notesRu": "SEE PAGE 3743-12",
+   "notesRu": "СМ. СТР. 3743-12",
    "page": "3743-15",
    "sec": "3743",
    "fig": 200
@@ -69883,7 +69883,7 @@
    "nameRu": "КОРОБКА",
    "qty": "1",
    "notes": "SEE PAGE 3743-12",
-   "notesRu": "SEE PAGE 3743-12",
+   "notesRu": "СМ. СТР. 3743-12",
    "page": "3743-15",
    "sec": "3743",
    "fig": 200
@@ -69955,7 +69955,7 @@
    "nameRu": "МОНТАЖНЫЕ ДЕТАЛИ",
    "qty": "4",
    "notes": "SEE PAGE 3743-6",
-   "notesRu": "SEE PAGE 3743-6",
+   "notesRu": "СМ. СТР. 3743-6",
    "page": "3743-15",
    "sec": "3743",
    "fig": 200
@@ -69967,7 +69967,7 @@
    "nameRu": "МОНТАЖНЫЕ ДЕТАЛИ",
    "qty": "4",
    "notes": "SEE PAGE 3743-10",
-   "notesRu": "SEE PAGE 3743-10",
+   "notesRu": "СМ. СТР. 3743-10",
    "page": "3743-15",
    "sec": "3743",
    "fig": 200
@@ -71719,7 +71719,7 @@
    "nameRu": "ПАКЕТ КЛАПАНОВ",
    "qty": "1",
    "notes": "SEE PAGE 3763-3A",
-   "notesRu": "SEE PAGE 3763-3A",
+   "notesRu": "СМ. СТР. 3763-3A",
    "page": "3763-3",
    "sec": "3763",
    "fig": 209
@@ -74251,7 +74251,7 @@
    "nameRu": "ТЯГА",
    "qty": "1",
    "notes": "SEE PAGE 3840-2-8",
-   "notesRu": "SEE PAGE 3840-2-8",
+   "notesRu": "СМ. СТР. 3840-2-8",
    "page": "3763-17",
    "sec": "3763",
    "fig": 218
@@ -74263,7 +74263,7 @@
    "nameRu": "РОТАТОР",
    "qty": "1",
    "notes": "SEE PAGE 3860-2-4",
-   "notesRu": "SEE PAGE 3860-2-4",
+   "notesRu": "СМ. СТР. 3860-2-4",
    "page": "3763-17",
    "sec": "3763",
    "fig": 218
@@ -74275,7 +74275,7 @@
    "nameRu": "ГРЕЙФЕР",
    "qty": "1",
    "notes": "SEE PAGE 3803-2-12",
-   "notesRu": "SEE PAGE 3803-2-12",
+   "notesRu": "СМ. СТР. 3803-2-12",
    "page": "3763-17",
    "sec": "3763",
    "fig": 218
@@ -74491,7 +74491,7 @@
    "nameRu": "КРЕПЕЖНЫЙ ШТИФТ",
    "qty": "1",
    "notes": "SEE PAGE 3743-2,6,10",
-   "notesRu": "SEE PAGE 3743-2,6,10",
+   "notesRu": "СМ. СТР. 3743-2,6,10",
    "page": "3763-17",
    "sec": "3763",
    "fig": 218
@@ -74515,7 +74515,7 @@
    "nameRu": "ТЯГА",
    "qty": "1",
    "notes": "SEE PAGE 3840-2-8",
-   "notesRu": "SEE PAGE 3840-2-8",
+   "notesRu": "СМ. СТР. 3840-2-8",
    "page": "3763-17B",
    "sec": "3763",
    "fig": 219
@@ -74527,7 +74527,7 @@
    "nameRu": "РОТАТОР",
    "qty": "1",
    "notes": "SEE PAGE 3860-2-4",
-   "notesRu": "SEE PAGE 3860-2-4",
+   "notesRu": "СМ. СТР. 3860-2-4",
    "page": "3763-17B",
    "sec": "3763",
    "fig": 219
@@ -74539,7 +74539,7 @@
    "nameRu": "ГРЕЙФЕР",
    "qty": "1",
    "notes": "SEE PAGE 3803-2-12",
-   "notesRu": "SEE PAGE 3803-2-12",
+   "notesRu": "СМ. СТР. 3803-2-12",
    "page": "3763-17B",
    "sec": "3763",
    "fig": 219
@@ -74743,7 +74743,7 @@
    "nameRu": "КРЕПЕЖНЫЙ ШТИФТ",
    "qty": "1",
    "notes": "SEE PAGE 3743-2,6",
-   "notesRu": "SEE PAGE 3743-2,6",
+   "notesRu": "СМ. СТР. 3743-2,6",
    "page": "3763-17B",
    "sec": "3763",
    "fig": 219
@@ -76267,7 +76267,7 @@
    "nameRu": "ЦИЛИНДР",
    "qty": "1",
    "notes": "SEE PAGE 3865-2",
-   "notesRu": "SEE PAGE 3865-2",
+   "notesRu": "СМ. СТР. 3865-2",
    "page": "3803-3",
    "sec": "3803",
    "fig": 228
@@ -76555,7 +76555,7 @@
    "nameRu": "ЦИЛИНДР",
    "qty": "1",
    "notes": "SEE PAGE 3865-4",
-   "notesRu": "SEE PAGE 3865-4",
+   "notesRu": "СМ. СТР. 3865-4",
    "page": "3803-5",
    "sec": "3803",
    "fig": 229
@@ -76999,7 +76999,7 @@
    "nameRu": "ГИДРОЦИЛИНДР",
    "qty": "1",
    "notes": "SEE PAGE 3865-6",
-   "notesRu": "SEE PAGE 3865-6",
+   "notesRu": "СМ. СТР. 3865-6",
    "page": "3803-7",
    "sec": "3803",
    "fig": 230
@@ -77239,7 +77239,7 @@
    "nameRu": "ГИДРОЦИЛИНДР",
    "qty": "1",
    "notes": "SEE PAGE 3865-6",
-   "notesRu": "SEE PAGE 3865-6",
+   "notesRu": "СМ. СТР. 3865-6",
    "page": "3803-9",
    "sec": "3803",
    "fig": 231
@@ -77299,7 +77299,7 @@
    "nameRu": "ГИДРОЦИЛИНДР",
    "qty": "1",
    "notes": "SEE PAGE 3865-4",
-   "notesRu": "SEE PAGE 3865-4",
+   "notesRu": "СМ. СТР. 3865-4",
    "page": "3803-11",
    "sec": "3803",
    "fig": 232
@@ -77563,7 +77563,7 @@
    "nameRu": "ГИДРОЦИЛИНДР",
    "qty": "1",
    "notes": "SEE PAGE 3865-2",
-   "notesRu": "SEE PAGE 3865-2",
+   "notesRu": "СМ. СТР. 3865-2",
    "page": "3803-13",
    "sec": "3803",
    "fig": 233

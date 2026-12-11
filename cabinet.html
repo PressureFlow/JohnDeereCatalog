@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кабинет — JD 1110D</title>
+  <meta name="description" content="Учёт объёма леса, выручки и работ сотрудников">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#0d120e">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="JD Кабинет">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+  <script>
+    try {
+      var savedTheme = localStorage.getItem("jd-theme");
+      if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="cabinet.css">
+</head>
+<body>
+  <header class="topbar cabinet-topbar">
+    <div class="brand">
+      <a class="logo" href="index.html" aria-label="Назад в каталог запчастей">JD</a>
+      <div class="brand-text">
+        <h1>Кабинет</h1>
+        <p>Учёт объёма, выручки и работ</p>
+      </div>
+    </div>
+
+    <div class="top-actions">
+      <button class="role-pill" id="rolePill" type="button" title="Сменить режим">Мастер</button>
+      <a class="btn install-btn" href="index.html">Каталог</a>
+      <button class="icon-btn" id="themeBtn" type="button" title="Сменить тему" aria-label="Сменить тему">◐</button>
+    </div>
+  </header>
+
+  <main class="cab-main">
+    <nav class="cab-nav" id="nav" aria-label="Разделы кабинета">
+      <button type="button" data-tab="dashboard" class="active">Обзор</button>
+      <button type="button" data-tab="journal">Журнал</button>
+      <button type="button" data-tab="employees">Сотрудники</button>
+      <button type="button" data-tab="settings">Настройки</button>
+    </nav>
+
+    <section id="view" aria-live="polite"></section>
+  </main>
+
+  <dialog id="modal" class="cab-modal" aria-label="Форма"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="cabinet.js"></script>
+</body>
+</html>

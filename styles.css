@@ -260,6 +260,8 @@ select:focus { border-color: var(--green); }
 .btn:hover { filter: brightness(1.12); }
 .btn:active { transform: translateY(1px); }
 
+a.btn, a.logo { text-decoration: none; }
+
 .btn.ghost {
   background: transparent;
   border-color: var(--border);
@@ -1277,6 +1279,11 @@ dialog.lightbox:not([open]) { display: none; }
 }
 
 @media (max-width: 520px) {
+  .brand-text p { display: none; }
+  .brand-text h1 { font-size: 16px; }
+  .logo { width: 34px; height: 34px; font-size: 14px; border-radius: 9px; }
+  .topbar { padding: 9px 12px; }
+  .install-btn { height: 32px; padding: 0 10px; font-size: 12px; }
   .col-key { width: 34px; padding: 8px 4px 8px 6px; }
   th.col-key { font-size: 9.5px; text-align: center; }
   td.col-key { text-align: center; color: var(--pn); font-weight: 700; }

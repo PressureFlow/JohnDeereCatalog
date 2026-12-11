@@ -1,10 +1,13 @@
 /* Service worker: offline cache for the parts app. */
-const CACHE = "jd1110d-v2";
+const CACHE = "jd1110d-v4";
 const CORE = [
   "./",
   "./index.html",
+  "./cabinet.html",
   "./styles.css",
+  "./cabinet.css",
   "./app.js",
+  "./cabinet.js",
   "./data.js",
   "./manifest.webmanifest",
   "./icons/icon-192.png",

@@ -13,6 +13,20 @@
   "background_color": "#0d120e",
   "theme_color": "#0d120e",
   "categories": ["productivity", "utilities"],
+  "shortcuts": [
+    {
+      "name": "Кабинет учёта",
+      "short_name": "Кабинет",
+      "url": "./cabinet.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Каталог запчастей",
+      "short_name": "Каталог",
+      "url": "./index.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ],
   "icons": [
     {
       "src": "icons/icon-192.png",
